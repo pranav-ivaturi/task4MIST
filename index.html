@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Task 4 — Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root {
+      --bg: #141414;
+      --card: #1F1F1F;
+      --accent: #E50914;
+      --text: #E5E5E5;
+      --border: #2a2a2a;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, system-ui, sans-serif;
+    }
+
+    .site-title {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    nav a {
+      color: var(--text);
+    }
+
+    .accent-btn {
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 600;
+      padding: 0.35rem 0.9rem;
+      border-radius: 4px;
+    }
+
+    .genre-tile {
+      background: var(--card);
+      border: 1px solid var(--border);
+      width: 14rem;
+      padding: 1.35rem;
+      border-radius: 6px;
+      text-align: center;
+      font-weight: 600;
+      color: #ffffff;
+      font-size: 1.2rem;
+    }
+
+    .footer-note {
+      color: #8b8b8b;
+      font-size: 0.85rem;
+      margin-top: 2rem;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+<header class="px-6 py-4 border-b border-white/10">
+  <div class="grid grid-cols-3 items-center">
+
+    <div>
+      <span class="text-2xl site-title">Task 4</span>
+    </div>
+
+    <nav class="flex justify-center gap-6 text-sm">
+      <a href="index.html">Home</a>
+      <a href="genres.html">All movies</a>
+    </nav>
+
+    <div class="flex justify-end">
+      <a href="genres.html?surprise=1" class="accent-btn text-sm">Surprise Me</a>
+    </div>
+
+  </div>
+</header>
+
+
+<main class="flex-1 flex flex-col items-center justify-center px-6 py-8">
+
+  <!-- Netflix-style taglines -->
+  <div class="text-center mb-10 max-w-2xl">
+    <h1 class="text-4xl font-extrabold mb-4">
+      Unlimited Movies, Shows, Anime — All in One Place.
+    </h1>
+    <p class="text-lg text-gray-300">
+      Discover your next favorite story. Watch anytime. Explore every genre.
+    </p>
+  </div>
+
+  <h2 class="text-3xl font-bold mb-8 text-center">Browse by Genre</h2>
+
+  <div class="grid grid-cols-3 gap-8 place-items-center">
+    <a href="genres.html?genre=Anime%20Movie" class="genre-tile">Anime Movies</a>
+    <a href="genres.html?genre=Anime%20Show" class="genre-tile">Anime Shows</a>
+    <a href="genres.html?genre=Hollywood" class="genre-tile">Hollywood Movies</a>
+
+    <a href="genres.html?genre=Netflix%20Show" class="genre-tile">Top Netflix Shows</a>
+    <a href="genres.html?genre=Animated%20Movie" class="genre-tile">Animated Movies</a>
+    <a href="genres.html?genre=Korean%20Show" class="genre-tile">Korean Shows</a>
+
+    <a href="genres.html?genre=Korean%20Movie" class="genre-tile">Korean Movies</a>
+    <a href="genres.html?genre=Documentary" class="genre-tile">Documentaries</a>
+    <a href="genres.html?genre=Wildlife" class="genre-tile">Wildlife</a>
+  </div>
+
+  <!-- restored footer-note inside main -->
+  <p class="footer-note">
+    A Netflix-inspired movie browsing site.
+  </p>
+
+ 
+<footer class="py-4 border-t border-white/10 text-center">
+  <a href="about.html" class="text-gray-300 text-sm hover:underline">About</a>
+</footer>
+
+</body>
+</html>
